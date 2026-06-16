@@ -60,3 +60,4 @@ export const taxRules = {
   longTermRate: '0%, 15%, or 20% depending on income',
 };
 // adjust
+// not sure why
