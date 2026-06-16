@@ -59,3 +59,4 @@ export const taxRules = {
   shortTermRate: 'Ordinary income rate',
   longTermRate: '0%, 15%, or 20% depending on income',
 };
+// adjust
