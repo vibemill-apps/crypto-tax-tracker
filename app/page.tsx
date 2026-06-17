@@ -18,7 +18,7 @@ export default function Page() {
   const topHarvest = harvestOpportunities[0];
 
   return (
-    <article className="max-w-[700px] mx-auto px-4 py-12 font-serif text-[#1a1a1a] leading-relaxed">
+    <article className="max-w-[700px] mx-auto px-5 py-12 font-serif text-[#1a1a1a] leading-relaxed">
       {/* Header */}
       <header className="mb-10 border-b border-gray-200 pb-6">
         <div className="text-xs uppercase tracking-widest text-gray-500 mb-3 font-sans">Tracker Bureau</div>
